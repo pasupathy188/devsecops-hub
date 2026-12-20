@@ -1,4 +1,6 @@
 ﻿FROM node:22-alpine
+RUN npm install -g npm@latest
+RUN apk update && apk upgrade
 
 WORKDIR /app
 
